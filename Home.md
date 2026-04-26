@@ -2,6 +2,8 @@
 
 Selamat datang di wiki resmi project **TaskFlow**, aplikasi To-Do List Manager berbasis desktop yang dibangun dengan Java dan JavaFX sebagai tugas kelompok mata kuliah Pemrograman Berorientasi Objek.
 
+<img width="1919" height="1079" alt="final-app" src="https://github.com/user-attachments/assets/7c19e547-6bc1-4757-bc3c-eb1d3b40e56b" />
+
 ---
 
 ## Tentang Project
